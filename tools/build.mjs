@@ -46,6 +46,7 @@ export async function build({ root = ROOT, out = path.join(root, '_site'), data,
   for (const name of ['index.html', 'stylesheet.css', 'favicon.png', 'portrait.jpg', 'about', 'portfolio', 'works']) {
     await cp(path.join(root, name), path.join(out, name), { recursive: true });
   }
+  if ((await stat(path.join(root, 'memotree')).catch(() => null))?.isDirectory()) await cp(path.join(root, 'memotree'), path.join(out, 'memotree'), { recursive: true });
   if (assetRoot !== root) {
     const uploads = path.join(assetRoot, 'works/uploads');
     if (await stat(uploads).catch(() => null)) await cp(uploads, path.join(out, 'works/uploads'), { recursive: true });
