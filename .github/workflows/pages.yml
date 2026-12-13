@@ -49,6 +49,7 @@ jobs:
       - if: steps.memo-links.outputs.publish == 'true'
         run: |
           node tools/build.mjs
+          cp tools/memo-route-fallback.html _site/404.html
           node tools/build-public-memo-links.mjs "$RUNNER_TEMP/memo-tree-note-ids.json" _site/memotree
       - if: steps.memo-links.outputs.publish == 'true'
         uses: actions/configure-pages@v5

@@ -1,4 +1,7 @@
 const endpoint = 'https://gcrmmpqynnhklicnqokr.supabase.co/functions/v1/memo-tree-public-visits';
+const noteIdsURL = 'https://moribetakehito.github.io/memo-tree-pages/note-ids.json';
+const timelinePath = '/memotree/';
+const isNoteId = id => typeof id === 'string' && /^[A-Za-z0-9_-]{1,160}$/.test(id) && id.toLowerCase() !== 'admin';
 
 async function request(method) {
   const response = await fetch(endpoint, {
@@ -13,9 +16,45 @@ async function request(method) {
 }
 
 const timeline = document.getElementById('timeline');
-if (timeline) {
+const missingPage = document.getElementById('memo-route-status');
+if (missingPage) {
+  const id = /^\/memotree\/([^/]+)\/?$/.exec(location.pathname)?.[1];
+  if (isNoteId(id)) {
+    const back = document.getElementById('memo-route-back');
+    back.href = timelinePath;
+    back.textContent = '公開タイムラインへ';
+    missingPage.textContent = '公開メモを確認しています…';
+    try {
+      const idsUrl = new URL(noteIdsURL);
+      idsUrl.searchParams.set('at', String(Date.now()));
+      const result = await fetch(idsUrl, {cache:'no-store', credentials:'omit', signal:AbortSignal.timeout(8000)});
+      if (!result.ok) throw new Error();
+      const ids = await result.json();
+      if (!Array.isArray(ids)) throw new Error();
+      if (ids.includes(id)) {
+        const params = new URLSearchParams(location.search);
+        params.set('note',id);
+        location.replace(timelinePath + '?' + params.toString());
+      } else {
+        missingPage.textContent = '公開中のメモが見つかりません';
+      }
+    } catch {
+      missingPage.textContent = 'メモの公開状況を確認できませんでした';
+    }
+  }
+} else if (timeline) {
   const frameUrl = new URL(timeline.src);
-  if (!frameUrl.hash && location.hash.startsWith('#note=')) {
+  const pageUrl = new URL(location.href);
+  const note = pageUrl.pathname === timelinePath ? pageUrl.searchParams.get('note') : null;
+  if (!frameUrl.hash && isNoteId(note)) {
+    frameUrl.searchParams.set('at', String(Date.now()));
+    frameUrl.hash = new URLSearchParams({note}).toString();
+    timeline.src = frameUrl.href;
+    pageUrl.pathname = timelinePath + note;
+    pageUrl.searchParams.delete('note');
+    pageUrl.hash = '';
+    history.replaceState(history.state, '', pageUrl);
+  } else if (!frameUrl.hash && location.hash.startsWith('#note=')) {
     frameUrl.hash = location.hash;
     timeline.src = frameUrl.href;
   }
