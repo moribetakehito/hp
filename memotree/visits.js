@@ -14,7 +14,11 @@ async function request(method) {
 
 const timeline = document.getElementById('timeline');
 if (timeline) {
-  if (location.hash.startsWith('#note=')) timeline.src += location.hash;
+  const frameUrl = new URL(timeline.src);
+  if (!frameUrl.hash && location.hash.startsWith('#note=')) {
+    frameUrl.hash = location.hash;
+    timeline.src = frameUrl.href;
+  }
   void request('POST').catch(() => {});
 } else {
   const status = document.getElementById('status');
