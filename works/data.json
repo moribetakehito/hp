@@ -1,7 +1,8 @@
 {
   "version": 2,
   "tags": [
-    "家具"
+    "家具",
+    "コンクリート・ポエトリーで建築図面を描く"
   ],
   "works": [
     {
@@ -167,7 +168,9 @@
         "/works/20260511_cp/images/HH_MDtoCP2.png",
         "/works/20260511_cp/images/153375.jpg"
       ],
-      "tags": [],
+      "tags": [
+        "コンクリート・ポエトリーで建築図面を描く"
+      ],
       "info": [],
       "content": [
         {
