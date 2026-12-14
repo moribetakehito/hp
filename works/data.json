@@ -1,5 +1,99 @@
 {
+  "version": 2,
+  "tags": [
+    "家具"
+  ],
   "works": [
+    {
+      "id": "20261130",
+      "date": "20261130",
+      "title": "3枚の合板からベッドを作る",
+      "venue": "",
+      "subtitle": "",
+      "description": "3枚の構造用合板(ｔ=12)を使ってセミダブルベッドを制作した。\n\nホームセンターで12mmの合板と垂木に使う30×40のLVLを購入し、カットしてもらう。\n\nドリルビットでの穴あけとビス打ちだけで、3種類のパーツを作る。\n\n分解して台車で運搬可能。",
+      "images": [
+        "/works/uploads/1797219108210-d3c9573c5b12.jpg",
+        "/works/uploads/1797219121537-f2c7d639b135.jpg",
+        "/works/uploads/1797219141206-018c0a711325.jpg",
+        "/works/uploads/1797219170928-4ffa30098dac.jpg",
+        "/works/uploads/1797219272097-af89af343a15.jpg",
+        "/works/uploads/1797219357778-9d356bd383d0.jpg"
+      ],
+      "tags": [
+        "家具"
+      ],
+      "info": [],
+      "content": [
+        {
+          "type": "text",
+          "text": "3枚の構造用合板(ｔ=12)を使ってセミダブルベッドを制作した。",
+          "style": "body"
+        },
+        {
+          "type": "image",
+          "src": "/works/uploads/1797219108210-d3c9573c5b12.jpg",
+          "alt": "",
+          "caption": "",
+          "width": "full",
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "src": "/works/uploads/1797219121537-f2c7d639b135.jpg",
+          "alt": "",
+          "caption": "",
+          "width": "full",
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "src": "/works/uploads/1797219141206-018c0a711325.jpg",
+          "alt": "",
+          "caption": "",
+          "width": "full",
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "src": "/works/uploads/1797219170928-4ffa30098dac.jpg",
+          "alt": "",
+          "caption": "",
+          "width": "full",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "ホームセンターで12mmの合板と垂木に使う30×40のLVLを購入し、カットしてもらう。",
+          "style": "body"
+        },
+        {
+          "type": "image",
+          "src": "/works/uploads/1797219272097-af89af343a15.jpg",
+          "alt": "",
+          "caption": "",
+          "width": "full",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "ドリルビットでの穴あけとビス打ちだけで、3種類のパーツを作る。",
+          "style": "body"
+        },
+        {
+          "type": "image",
+          "src": "/works/uploads/1797219357778-9d356bd383d0.jpg",
+          "alt": "",
+          "caption": "",
+          "width": "full",
+          "align": "center"
+        },
+        {
+          "type": "text",
+          "text": "分解して台車で運搬可能。",
+          "style": "body"
+        }
+      ]
+    },
     {
       "id": "20260529",
       "date": "20260529",
@@ -12,6 +106,47 @@
         "/works/uploads/umdskybldng_cp-04.png",
         "/works/uploads/umdskybldng_cp-01.png",
         "/works/uploads/umdskybldng_cp-02.png"
+      ],
+      "tags": [],
+      "info": [],
+      "content": [
+        {
+          "type": "text",
+          "text": "コンクリート・ポエトリーで梅田スカイビルの図面を描きました。\n梅田スカイビルは原広司が1993年に作りました。\nこのビルはロケットの発射台であり、真ん中に開いている孔は宇宙船が旅立った痕跡なのです。",
+          "style": "body"
+        },
+        {
+          "type": "image",
+          "src": "/works/uploads/umdskybldng_cp-03.png",
+          "alt": "",
+          "caption": "",
+          "width": "full",
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "src": "/works/uploads/umdskybldng_cp-04.png",
+          "alt": "",
+          "caption": "",
+          "width": "full",
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "src": "/works/uploads/umdskybldng_cp-01.png",
+          "alt": "",
+          "caption": "",
+          "width": "full",
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "src": "/works/uploads/umdskybldng_cp-02.png",
+          "alt": "",
+          "caption": "",
+          "width": "full",
+          "align": "center"
+        }
       ]
     },
     {
@@ -31,6 +166,87 @@
         "/works/20260511_cp/images/HH_MDtoCP.png",
         "/works/20260511_cp/images/HH_MDtoCP2.png",
         "/works/20260511_cp/images/153375.jpg"
+      ],
+      "tags": [],
+      "info": [],
+      "content": [
+        {
+          "type": "text",
+          "text": "友人の[自由の魔女エル](https://www.instagram.com/elyyy.0.universe/?hl=ja)からのお誘いで、展示に参加しました。",
+          "style": "body"
+        },
+        {
+          "type": "image",
+          "src": "/works/20260511_cp/images/CP-05.png",
+          "alt": "",
+          "caption": "",
+          "width": "full",
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "src": "/works/20260511_cp/images/CP-06.png",
+          "alt": "",
+          "caption": "",
+          "width": "full",
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "src": "/works/20260511_cp/images/CP-04.png",
+          "alt": "",
+          "caption": "",
+          "width": "full",
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "src": "/works/20260511_cp/images/CP-02.png",
+          "alt": "",
+          "caption": "",
+          "width": "full",
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "src": "/works/20260511_cp/images/CP-03.png",
+          "alt": "",
+          "caption": "",
+          "width": "full",
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "src": "/works/20260511_cp/images/CP-01.png",
+          "alt": "",
+          "caption": "",
+          "width": "full",
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "src": "/works/20260511_cp/images/HH_MDtoCP.png",
+          "alt": "",
+          "caption": "",
+          "width": "full",
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "src": "/works/20260511_cp/images/HH_MDtoCP2.png",
+          "alt": "",
+          "caption": "",
+          "width": "full",
+          "align": "center"
+        },
+        {
+          "type": "image",
+          "src": "/works/20260511_cp/images/153375.jpg",
+          "alt": "",
+          "caption": "",
+          "width": "full",
+          "align": "center"
+        }
       ]
     }
   ]
